@@ -1,5 +1,4 @@
 import {
-  creator,
   javascript,
   typescript,
   html,
@@ -16,6 +15,8 @@ import {
   chatWebImg,
   cueblocks,
   smartdata,
+  ey,
+  nirvanasage,
   kegelKlockImg,
   soundHealerImg,
   memoriesTimelineImg,
@@ -84,14 +85,36 @@ const technologies = [
 
 const experiences = [
   {
+    title: "Senior Software Engineer",
+    company_name: "EY - Ernst & young",
+    icon: ey,
+    iconBg: "#383E56",
+    date: "nov 2026 - Present",
+    technologies: [
+      "React.js",
+      "Node.js",
+      "Block-Chain",
+      "Ethereum",
+      "Solidity",
+      "Smart Contracts",
+      "Web3.js",
+      "Code Review",
+    ],
+    points: [
+      "Developing decentralized applications on the Ethereum blockchain.",
+      "Architecting scalable solutions for handling large volumes transactional data safely.",
+    ],
+  },
+  {
     title: "Senior Software Associate",
     company_name: "SmartData",
     icon: smartdata,
     iconBg: "#383E56",
-    date: "nov 2022 - Present",
+    date: "nov 2022 - nov 2026",
     technologies: [
       "React.js",
       "Node.js",
+      "Python",
       "FastAPI",
       "FHIR",
       "HIPAA",
@@ -114,6 +137,7 @@ const experiences = [
     date: "feb 2022 - nov 2022",
     technologies: [
       "React.js",
+      "Node.js",
       "JavaScript",
       "Shopify Apps",
       "Responsive UI",
@@ -128,14 +152,12 @@ const experiences = [
   },
   {
     title: "Freelance Full Stack Developer",
-    // TODO: swap for the real NirvanaSage logo once available (src/assets/company/)
     company_name: "NirvanaSage",
-    icon: creator,
+    icon: nirvanasage,
     iconBg: "#383E56",
     date: "sep 2020 - jan 2022",
     technologies: [
       "React",
-      "Node.js",
       "Express",
       "Firebase",
       "Django",
