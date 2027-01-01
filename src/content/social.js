@@ -12,7 +12,8 @@ export const social = {
   linkedin: "https://www.linkedin.com/in/jashan-dhiman-07aa3820b/",
 
   // TODO: drop the PDF in public/ and point at it, e.g. "/jashan-dhiman-resume.pdf"
-  resumeUrl: "https://drive.google.com/file/d/1phOPbfd9a7mZf2i7BEk9z51ATWEjWhPD/view?usp=sharing",
+  resumeUrl:
+    "https://drive.google.com/file/d/1XS6NilsFoemPQYTseXiUUGkxbIqBdqyT/view?usp=sharing",
 };
 
 // Shown next to the hero links when set, e.g. "Mohali, India · open to remote".

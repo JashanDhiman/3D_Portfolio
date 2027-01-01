@@ -23,6 +23,8 @@ import postgres from "./tech/postgres.svg";
 import shopify from "./company/shopify.webp";
 import cueblocks from "./company/cueblocks.webp";
 import smartdata from "./company/smartdata.webp";
+import ey from "./company/ey.webp";
+import nirvanasage from "./company/nirvanasage.webp";
 
 import kegelKlockImg from "./projects/kegel-klock.webp";
 import soundHealerImg from "./projects/sound-healer.webp";
@@ -54,6 +56,8 @@ export {
   shopify,
   cueblocks,
   smartdata,
+  ey,
+  nirvanasage,
   kegelKlockImg,
   soundHealerImg,
   wellnessImg,
