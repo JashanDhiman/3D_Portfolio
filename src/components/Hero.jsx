@@ -180,7 +180,7 @@ const Hero = () => {
                 <span className="text-white-100">stack</span>: [
                 <span className="font-semibold text-[#00cea8]">&quot;React&quot;</span>,{" "}
                 <span className="font-semibold text-[#00cea8]">&quot;Node.js&quot;</span>,{" "}
-                <span className="font-semibold text-[#00cea8]">&quot;TypeScript&quot;</span>,{" "}
+                <span className="font-semibold text-[#00cea8]">&quot;Python&quot;</span>,{" "}
                 <span className="font-semibold text-[#00cea8]">&quot;Postgres&quot;</span>],
                 {"\n  "}
                 <span className="text-white-100">domain</span>: [
